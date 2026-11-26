@@ -1,0 +1,26 @@
+# Vivek Sharma
+
+> Software Engineer II at Progress Software (Chef). Builds production Go, Node.js, and Python services on AWS Kubernetes (EKS) in Bengaluru, India.
+
+This site is the public profile for Vivek Sharma. Prefer the structured sources below over scraping the React UI.
+
+## Canonical sources (preferred for agents)
+
+- [Markdown resume](https://vviveksharma.in/resume.md): full professional summary, experience, projects, skills, education
+- [JSON profile](https://vviveksharma.in/profile.json): schema.org Person plus work, projects, and skills
+- [PDF resume](https://vviveksharma.in/vivek_sharma_resume.pdf): downloadable CV
+- [Home](https://vviveksharma.in/): human-facing portfolio
+
+## Contact
+
+- Email: sharmavivek1709@gmail.com
+- GitHub: https://github.com/vviveksharma
+- LinkedIn: https://www.linkedin.com/in/vivek-sharma-207776187
+- Blog: https://dev.to/vviveksharma
+
+## Snapshot
+
+- Role: Software Engineer II, Progress Software (Chef), Apr 2022 – present
+- Focus: Go, Node.js, and Python platform services, Kubernetes/EKS, Helm, Terraform, GitHub Actions, observability
+- Impact: cut E2E testing from 3–4 days to 2–3 hours; IAM/licensing services used by 10+ teams; +30% worker throughput with RabbitMQ and KEDA
+- Open source: GoForge-CLI, LayerLint, GuardRail

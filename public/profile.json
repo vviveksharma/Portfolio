@@ -1,0 +1,99 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Vivek Sharma",
+  "url": "https://vviveksharma.in",
+  "email": "mailto:sharmavivek1709@gmail.com",
+  "telephone": "+919958284950",
+  "jobTitle": "Software Engineer II",
+  "description": "Software engineer shipping production Go, Node.js, and Python platform services on AWS Kubernetes (EKS) at Progress Software (Chef).",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Bengaluru",
+    "addressCountry": "IN"
+  },
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Progress Software"
+  },
+  "sameAs": [
+    "https://github.com/vviveksharma",
+    "https://www.linkedin.com/in/vivek-sharma-207776187",
+    "https://dev.to/vviveksharma"
+  ],
+  "knowsAbout": [
+    "Go",
+    "Node.js",
+    "Python",
+    "Kubernetes",
+    "Amazon EKS",
+    "Helm",
+    "Terraform",
+    "Docker",
+    "GitHub Actions",
+    "Prometheus",
+    "RabbitMQ",
+    "KEDA",
+    "OpenAPI",
+    "JWT",
+    "SSO",
+    "RBAC",
+    "platform engineering",
+    "distributed systems"
+  ],
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Dr. Akhilesh Das Gupta Institute of Technology and Management"
+  },
+  "workExperience": [
+    {
+      "employer": "Progress Software",
+      "title": "Software Engineer II",
+      "location": "Bengaluru, India",
+      "startDate": "2022-04",
+      "endDate": null,
+      "highlights": [
+        "Operates production workloads on AWS Kubernetes (EKS): Docker images to ECR, Helm releases, Terraform, and GitHub Actions that cut E2E testing from 3–4 days to 2–3 hours.",
+        "Builds and maintains production Go services for platform IAM and licensing (JWT, SSO, RBAC) adopted by 10+ teams; owned design through deployment on the shared cluster.",
+        "Scaled event-driven workers on Kubernetes with RabbitMQ and KEDA (retries, dead-letter handling), raising job throughput 30%; debugged misbehaving jobs in production.",
+        "Improved platform observability with Prometheus metrics, structured logging, and a log-streaming service for faster incident investigation across microservices.",
+        "Raised engineering bar across four services: OpenAPI schemas, lint-and-generate CI, and conventions adopted org-wide through design review and pairing.",
+        "Built AI-powered engineering workflows using GitHub Copilot, Claude, MCP, RAG, and multi-agent pipelines to generate service code, unit tests, and integration tests, with review before merge."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "GoForge-CLI",
+      "url": "https://github.com/vviveksharma/Goforge-CLI",
+      "stack": ["Go", "Docker", "OpenAPI", "PostgreSQL", "Redis"],
+      "description": "Open-source Go CLI for platform-style scaffolding: microservices, API contracts, and Docker images with consistent defaults."
+    },
+    {
+      "name": "LayerLint",
+      "url": "https://github.com/vviveksharma/layerLint",
+      "website": "https://layerlint.in",
+      "stack": ["Go", "React", "TypeScript", "Docker", "GitHub Actions"],
+      "description": "Open-source Go tool with a React/TypeScript UI; container CI automation that flags Dockerfile layer-cache issues before builds break pipelines."
+    },
+    {
+      "name": "GuardRail",
+      "url": "https://github.com/vviveksharma/GuardRail",
+      "stack": ["Go", "Redis", "JWT", "PostgreSQL"],
+      "description": "Reusable Go auth module (JWT, Redis revocation) for secure service APIs on the platform."
+    }
+  ],
+  "skills": {
+    "languages": ["Go", "Node.js", "Python", "Bash", "SQL"],
+    "kubernetesAndCloud": ["Kubernetes", "EKS", "KEDA", "Docker", "ECR", "AWS IAM", "Helm", "Terraform", "Linux"],
+    "delivery": ["GitHub Actions", "CI/CD", "OpenAPI", "code review", "production debugging"],
+    "platform": ["Go services", "distributed workers", "Kafka", "RabbitMQ", "microservices"],
+    "observability": ["Prometheus", "structured logging", "metrics", "incident troubleshooting"],
+    "security": ["JWT", "SSO", "RBAC", "PostgreSQL", "Redis", "DynamoDB"],
+    "ai": ["LLMs", "RAG", "MCP", "multi-agent pipelines", "GitHub Copilot", "Claude"]
+  },
+  "resume": {
+    "pdf": "https://vviveksharma.in/vivek_sharma_resume.pdf",
+    "markdown": "https://vviveksharma.in/resume.md"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://vviveksharma.in/#person",
+      "name": "Vivek Sharma",
+      "url": "https://vviveksharma.in",
+      "email": "mailto:sharmavivek1709@gmail.com",
+      "telephone": "+919958284950",
+      "jobTitle": "Software Engineer II",
+      "description": "Software engineer shipping production Go, Node.js, and Python platform services on AWS Kubernetes (EKS) at Progress Software (Chef).",
+      "image": "https://vviveksharma.in/logo.png",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Bengaluru",
+        "addressCountry": "IN"
+      },
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Progress Software"
+      },
+      "sameAs": [
+        "https://github.com/vviveksharma",
+        "https://www.linkedin.com/in/vivek-sharma-207776187",
+        "https://dev.to/vviveksharma"
+      ],
+      "knowsAbout": [
+        "Go",
+        "Node.js",
+        "Python",
+        "Kubernetes",
+        "Amazon EKS",
+        "Helm",
+        "Terraform",
+        "Docker",
+        "GitHub Actions",
+        "Prometheus",
+        "JWT",
+        "SSO",
+        "RBAC",
+        "platform engineering",
+        "distributed systems"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://vviveksharma.in/#website",
+      "url": "https://vviveksharma.in",
+      "name": "Vivek Sharma",
+      "description": "Portfolio of Vivek Sharma, Software Engineer (Go, Node.js, Python).",
+      "publisher": { "@id": "https://vviveksharma.in/#person" }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://vviveksharma.in/#webpage",
+      "url": "https://vviveksharma.in",
+      "name": "Vivek Sharma – Software Engineer (Go, Node.js, Python)",
+      "about": { "@id": "https://vviveksharma.in/#person" },
+      "mainEntity": { "@id": "https://vviveksharma.in/#person" }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+Contact: mailto:sharmavivek1709@gmail.com
+Preferred-Languages: en
+Canonical: https://vviveksharma.in/.well-known/security.txt
+Policy: https://vviveksharma.in/
